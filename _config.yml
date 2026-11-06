@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Junyou Zhu"
-description              : "Ph.D. Candidate in the Department of Computer Science at Technische Universität Berlin."
+description              : "Postdoctoral Researcher at TU Berlin and the Potsdam Institute for Climate Impact Research (PIK)."
 repository               : "JYZHU03/JYZHU03.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -38,7 +38,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Junyou Zhu"
   avatar           : "images/myself.png"
-  bio              : "Technische Universität Berlin"
+  bio              : "TU Berlin & PIK"
   location         : "Berlin, Germany"
   employer         :
   pubmed           : 

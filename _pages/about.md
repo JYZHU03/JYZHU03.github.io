@@ -35,8 +35,9 @@ redirect_from:
 [//]: # ()
 [//]: # (Please feel free to contact me if you are interested in any collaboration.)
 
-Welcome to my homepage! I am a third-year Ph.D. candidate in the Machine Learning Group at the Department of Computer Science, Technische Universität Berlin, Germany, supervised by [Prof. Klaus-Robert Müller](https://web.ml.tu-berlin.de/author/prof.-dr.-klaus-robert-muller/) and [Prof. Jürgen Kurths](https://www.pik-potsdam.de/members/kurths/homepage).
-In parallel, I am a doctoral researcher at the Potsdam Institute for Climate Impact Research (PIK), working under the guidance of [Dr. Frank Hellmann](https://www.pik-potsdam.de/members/hellmann).
+Welcome to my homepage! I am a postdoctoral researcher in the Machine Learning Group at Technische Universität Berlin (TU Berlin) and at the Potsdam Institute for Climate Impact Research (PIK), Germany. At PIK, I work under the guidance of [Dr. Frank Hellmann](https://www.pik-potsdam.de/members/hellmann).
+
+I successfully defended my doctoral dissertation at TU Berlin in October 2026, receiving *summa cum laude* (highest distinction). My doctoral research was conducted in the Machine Learning Group at the Department of Computer Science under the supervision of [Prof. Klaus-Robert Müller](https://web.ml.tu-berlin.de/author/prof.-dr.-klaus-robert-muller/) and [Prof. Jürgen Kurths](https://www.pik-potsdam.de/members/kurths/homepage).
 
 My research focuses on graph machine learning and machine learning for climate science. Current topics include:
 - Graph Representation Learning: theoretical and methodological aspects of node classification, link prediction, and graph classification.
@@ -44,6 +45,7 @@ My research focuses on graph machine learning and machine learning for climate s
 Please feel free to contact me if you are interested in potential research collaborations.
 
 # 🔥 News
+- *10.2026*: &nbsp;🎓 I successfully defended my doctoral dissertation at Technische Universität Berlin, receiving **summa cum laude (highest distinction)**!
 - *05.2026*: &nbsp;🎉🎉 One paper on landscapes learning for synchronization networks was accepted to **ICML 2026**! 
 - *04.2026*: &nbsp;🎉🎉 One paper on robust graph learning for fake news detection was accepted to **IEEE TKDE**! 
 - *10.2025*: &nbsp;🎉🎉 One paper on AI for power grids was accepted to **IEEE TKDE**! 
