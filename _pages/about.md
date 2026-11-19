@@ -37,7 +37,7 @@ redirect_from:
 
 Welcome to my homepage! I am a postdoctoral researcher in the Machine Learning Group at Technische Universität Berlin (TU Berlin) and at the Potsdam Institute for Climate Impact Research (PIK), Germany. At PIK, I work under the guidance of [Dr. Frank Hellmann](https://www.pik-potsdam.de/members/hellmann).
 
-I successfully defended my doctoral dissertation at TU Berlin in October 2026, receiving *summa cum laude* (highest distinction). My doctoral research was conducted in the Machine Learning Group at the Department of Computer Science under the supervision of [Prof. Klaus-Robert Müller](https://web.ml.tu-berlin.de/author/prof.-dr.-klaus-robert-muller/) and [Prof. Jürgen Kurths](https://www.pik-potsdam.de/members/kurths/homepage).
+I received my Ph.D. from TU Berlin in 2026 with highest distinction (*summa cum laude*). My doctoral research was conducted in the Machine Learning Group at the Department of Computer Science under the supervision of [Prof. Klaus-Robert Müller](https://web.ml.tu-berlin.de/author/prof.-dr.-klaus-robert-muller/) and [Prof. Jürgen Kurths](https://www.pik-potsdam.de/members/kurths/homepage).
 
 My research focuses on graph machine learning and machine learning for climate science. Current topics include:
 - Graph Representation Learning: theoretical and methodological aspects of node classification, link prediction, and graph classification.
