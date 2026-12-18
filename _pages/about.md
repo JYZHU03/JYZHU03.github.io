@@ -45,6 +45,7 @@ My research focuses on graph machine learning and machine learning for climate s
 Please feel free to contact me if you are interested in potential research collaborations.
 
 # 🔥 News
+- *12.2026*: &nbsp;🎉🎉 Our paper [**WaveGSSM**](https://arxiv.org/abs/2610.06540) on spatio-temporal graph learning has been accepted to **ICLR 2027**!
 - *10.2026*: &nbsp;🎓 I successfully defended my doctoral dissertation at Technische Universität Berlin, receiving **summa cum laude (highest distinction)**!
 - *05.2026*: &nbsp;🎉🎉 One paper on landscapes learning for synchronization networks was accepted to **ICML 2026**! 
 - *04.2026*: &nbsp;🎉🎉 One paper on robust graph learning for fake news detection was accepted to **IEEE TKDE**! 
@@ -56,6 +57,26 @@ Please feel free to contact me if you are interested in potential research colla
 
 # 📝 Selected Publications
 <small><sup style="font-size: 0.9em; font-weight: 700;">*</sup> Corresponding author.</small>
+
+<div class="paper-box paper-box--wide-figure">
+  <div class="paper-box-image">
+    <a href="images/ICLR2027.png">
+      <span class="badge">ICLR 2027</span>
+      <img src="images/ICLR2027.png" alt="WaveGSSM architecture showing how pattern and motion states evolve together">
+    </a>
+  </div>
+  <div class="paper-box-text" markdown="1">
+
+**WaveGSSM: Graph Wave State Space Models for Propagating Spatio-Temporal Patterns**
+
+**Junyou Zhu**, Fenying Cai, Ping Xiong, Christian Nauck, Langzhou He, Chao Gao, Jürgen Kurths, Frank&nbsp;Hellmann
+
+*Accepted at the 15th International Conference on Learning Representations.* (**ICLR 2027**)
+
+[Paper](https://arxiv.org/pdf/2610.06540) · [arXiv](https://arxiv.org/abs/2610.06540)
+
+  </div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026</div><img src='images/ICML2026.png' alt="sym" width="100%" height="100%"></div></div>
 <div class='paper-box-text' markdown="1">

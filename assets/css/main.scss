@@ -92,6 +92,26 @@
   }
 }
 
+.paper-box--wide-figure {
+  .paper-box-image {
+    padding: 2em .3em .4em;
+
+    .badge { top: 0; left: 0; }
+    img { height: auto; }
+  }
+
+  @include breakpoint(max-width $medium) {
+    flex-direction: column;
+
+    .paper-box-image {
+      flex: none;
+      width: 100%;
+      height: auto;
+      margin: 0 0 1em;
+    }
+  }
+}
+
 /* -------- 会议/期刊蓝底标签 .badge（保持原样，可省略这段） -------- */
 .badge {
   padding-left: 1rem;
